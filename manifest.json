@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-plugin-empty",
+  "name": "Obsidian Plugin Empty",
+  "version": "0.0.1",
+  "minAppVersion": "1.5.0",
+  "description": "Empty plugin scaffold for Obsidian",
+  "author": "See2et",
+  "authorUrl": "https://github.com/See2et",
+  "isDesktopOnly": false
+}

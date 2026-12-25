@@ -1,0 +1,28 @@
+{
+  "feature_name": "{{FEATURE_NAME}}",
+  "project_description": "{{PROJECT_DESCRIPTION}}",
+  "language": "ja",
+  "language_name": "Japanese",
+  "tooling": "opencode",
+  "config": {
+    "output_language_enforcement": "ja",
+    "stage_gate_enabled": true
+  },
+  "phase": "initialized",
+  "approvals": {
+    "requirements": {
+      "generated": false,
+      "approved": false
+    },
+    "design": {
+      "generated": false,
+      "approved": false
+    },
+    "tasks": {
+      "generated": false,
+      "approved": false
+    }
+  },
+  "created_at": "{{TIMESTAMP}}",
+  "updated_at": "{{TIMESTAMP}}"
+}
